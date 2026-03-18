@@ -1,0 +1,14 @@
+{
+    "Iban_Beneficiary": {
+        "country" : "Netherlands",
+        "currency" : "EUR",
+        "iban": "NL93RABO4244707905"
+    },
+    "Accountnumber_Beneficiary": {
+        "country" : "United Kingdom",
+        "currency" : "GBP",
+        "accountNumber" : "59888661",
+        "sortCode": "231470"
+
+    }
+}
